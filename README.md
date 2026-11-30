@@ -11,7 +11,21 @@ Built with **Electron + Vue 3 + TypeScript** (electron-vite).
 | <img src="screenshots/1.png" alt="Anchor window list in dark mode" width="260"> | <img src="screenshots/2.png" alt="Anchor window list in light mode" width="260"> | <img src="screenshots/3.png" alt="Anchor settings tab" width="260"> |
 
 
-## Download
+## Quick install
+
+1. Download the `.dmg` for your Mac from the **[latest release](https://github.com/harshadsatra/anchor/releases/latest)**:
+   `-arm64.dmg` for Apple Silicon (M1 and later), `-x64.dmg` for Intel.
+2. Open it and drag **Anchor** to **Applications**.
+3. Anchor isn't code-signed, so clear the macOS quarantine flag once:
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/Anchor.app
+   ```
+4. Open Anchor, then allow **Accessibility** and **Automation** (System Events) when macOS asks.
+5. Press **`Cmd+Shift+L`** or click the anchor in the menu bar.
+
+Stuck on a step? The details and fixes are below.
+
+## Download (details)
 
 Grab the latest `.dmg` from **[Releases](https://github.com/harshadsatra/anchor/releases)**,
 open it, and drag Anchor to Applications.
